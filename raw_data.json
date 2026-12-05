@@ -1,0 +1,62 @@
+import json
+q = [
+    {
+        "questions": "Which planet in our solar system has the most moons?",
+        "options": ["A. Mars", "B. Jupiter", "C. Saturn", "D. Uranus"],
+        "answer": "C"
+        },
+    {
+        "questions": "What is the chemical symbol for gold?",
+        "options": ["A.Go", "B. Ag", "C. Au", "D. Gd"],
+        "answer": "C"
+        },
+    {
+        "questions": "In which year did the Titanic sink?",
+        "options": ["A. 1905", "B. 1912", "C. 1918", "D. 1923"],
+        "answer": "B"
+        },
+    {
+        "questions": "Which country has the longest coastline in the world?",
+        "options": ["A.Russia", "B. Australia", "C.Indonesia", "D. Canada"],
+        "answer": "D"
+        },
+    {
+        "questions": "What is the hardest natural substance on Earth?",
+        "options": ["A. Quartz", "B. Topaz", "C. Diamond", "D.Corundum"],
+        "answer": "C"
+        },
+    {
+        "questions": "Who painted The Starry Night?",
+        "options": ["A. Claude Monet", "B. Vincent van Gogh", "C. Pablo Picasso", "D. Salvador Dalí"],
+        "answer": "B"
+        },
+    {
+        "questions": "What is the capital city of Australia?",
+        "options": ["A. Sydney", "B. Melbourne", "C. Canberra", "D. Brisbane"],
+        "answer": "C"
+        },
+    {
+        "questions": "How many bones are in the adult human body?",
+        "options": ["A. 186", "B. 206", "C. 226", "D. 256"],
+        "answer": "B"
+        },
+    {
+        "questions": "Which ocean is the deepest on Earth?",
+        "options": ["A. Atlantic Ocean", "B. Indian Ocean", "C. Southern Ocean", "D. Pacific Ocean"],
+        "answer": "D"
+        },
+    {
+        "questions": "What language has the most native speakers worldwide?",
+        "options": ["A. English", "B. Spanish", "C. Hindi", "D. Mandarin Chinese"],
+        "answer": "D"
+        }
+
+    ]
+    
+    
+try:
+    with open("raw_data", "w") as file:
+        json.dump(q, file, indent = 4)
+        print("Questions saved successfully!")
+except Exception as e:
+    print("Error:", e)
